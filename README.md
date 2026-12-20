@@ -4,6 +4,8 @@ An original underwater exploration game from **Samer Tallauze**. Pilot a survey 
 
 ## Play
 
+**[Play Echo Atlas live on Vercel →](https://lowtide-nine.vercel.app/)**
+
 Open `index.html` in a modern browser, or serve this directory using `python3 -m http.server 8000` and visit http://localhost:8000. No installation, accounts, API keys, or dependencies are required.
 
 | Input | Action |
@@ -25,7 +27,7 @@ Sonar recharges automatically. The minimap shows your drone and signal locations
 
 ## Credits
 
-**Project lead and publishing: Samer Tallauze** · [GitHub](https://github.com/samertall)
+**Project lead and publishing: Samer Tallauze** (AI-assisted implementation) · [GitHub](https://github.com/samertall)
 
 An independently implemented game inspired by the broad theme of underwater exploration, including [Jason Michalas's LOWTIDE](https://github.com/JasonMichalas/lowtide). This repository does not reproduce the original game's source, world, assets, story, or soundtrack and is not affiliated with that project.
 
